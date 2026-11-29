@@ -3,7 +3,7 @@ fll = "mise run files:find-long-lines"
 github = "go-grip --host 0.0.0.0 --port 80"
 
 [tools]
-"github:duckdb/duckdb" = "latest"
+duckdb = "latest"
 "github:chrishrb/go-grip" = "latest"
 go = "latest"
 kotlin = "latest"

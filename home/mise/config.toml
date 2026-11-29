@@ -20,7 +20,7 @@ tools = "mise ls --global --outdated"
 
 [tools]
 bun = "latest"
-"github:kucherenko/jscpd" = "latest"
+jscpd = "latest"
 "github:remotemobprogramming/mob" = "latest"
 "github:vladkens/macmon" = "latest"
 
@@ -69,7 +69,7 @@ postinstall = "usage --completions zsh >| $XDG_CACHE_HOME/zsh/completions/_usage
 
 [tools.worktrunk]
 version = "latest"
-depends = ["github:can1357/oh-my-pi", "opencode", "pi"]
+depends = ["oh-my-pi", "opencode", "pi"]
 postinstall = """
   wt config shell init zsh >| $XDG_CACHE_HOME/zsh/completions/_wt.zsh
 
@@ -92,7 +92,7 @@ postinstall = """
   git sync $vendor https://github.com/ayghri/i-have-adhd
 """
 
-[tools."github:can1357/oh-my-pi"]
+[tools.oh-my-pi]
 version = "latest"
 depends = ["bun"]
 postinstall = """
@@ -125,7 +125,7 @@ postinstall = """
 
 [tools.herdr]
 version = "latest"
-depends = ["go", "github:can1357/oh-my-pi", "opencode", "pi"]
+depends = ["go", "oh-my-pi", "opencode", "pi"]
 postinstall = """
   herdr completions zsh >| $XDG_CACHE_HOME/zsh/completions/_herdr.zsh
 
@@ -138,7 +138,7 @@ postinstall = """
 
 [tools."aqua:alibaba/open-code-review"]
 version = "latest"
-depends = ["github:can1357/oh-my-pi", "opencode", "pi"]
+depends = ["oh-my-pi", "opencode", "pi"]
 postinstall = """
   ocr completion zsh >| $XDG_CACHE_HOME/zsh/completions/_ocr.zsh
 
@@ -153,9 +153,9 @@ postinstall = """
   npm install @opencode-ai/plugin @opencode/plugin@beta
 """
 
-[tools."aqua:Gaurav-Gosain/tuios"]
+[tools.tuios]
 version = "latest"
-depends = ["github:can1357/oh-my-pi", "opencode", "pi"]
+depends = ["oh-my-pi", "opencode", "pi"]
 postinstall = """
   tuios completion zsh >| $XDG_CACHE_HOME/zsh/completions/_tuios.zsh
 

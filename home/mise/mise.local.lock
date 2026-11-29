@@ -2,6 +2,16 @@
 
 lockfile_version = 4
 
+[[tools.duckdb]]
+version = "2.0.1"
+backend = "aqua:duckdb/duckdb"
+specifiers = ["latest"]
+
+[tools.duckdb."platforms.macos-arm64"]
+checksum = "sha256:7809dc1ea9215db53f76bdd539e38186c2310b6a3b5800581bf65876048556aa"
+url = "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-osx-arm64.tar.gz"
+url_api = "https://api.github.com/repos/duckdb/duckdb/releases/assets/771954432"
+
 [[tools."github:chrishrb/go-grip"]]
 version = "0.11.0"
 backend = "github:chrishrb/go-grip"
@@ -12,16 +22,6 @@ checksum = "sha256:120d61d9487edc21bd460fa7fa9f4679b2387157e6f005a605cdde9613d5e
 checksum_source = "mise-versions"
 url = "https://github.com/chrishrb/go-grip/releases/download/v0.11.0/go-grip-v0.11.0-darwin-arm64.tar.gz"
 url_api = "https://api.github.com/repos/chrishrb/go-grip/releases/assets/688689821"
-
-[[tools."github:duckdb/duckdb"]]
-version = "2.0.1"
-backend = "github:duckdb/duckdb"
-specifiers = ["latest"]
-
-[tools."github:duckdb/duckdb"."platforms.macos-arm64"]
-checksum = "sha256:7809dc1ea9215db53f76bdd539e38186c2310b6a3b5800581bf65876048556aa"
-url = "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-osx-arm64.tar.gz"
-url_api = "https://api.github.com/repos/duckdb/duckdb/releases/assets/771954432"
 
 [[tools.go]]
 version = "1.27.4"
