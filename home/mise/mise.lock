@@ -165,8 +165,8 @@ url = "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/omp-darwin-
 url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/806514436"
 
 [[tools.opencode]]
-version = "2.4.2"
-aube = { path = "locks/opencode/2.4.2~009061c2", digest = "sha256:e2c041c208838433713c3f73ff7c42a6447e32b5f2d0cefdc7aee3697b8804ff" }
+version = "2.4.3"
+aube = { path = "locks/opencode/2.4.3~009061c2", digest = "sha256:5da9f96e12887bd64fae07f2740d8f28a8dc1d469eff6d9bdb81f05afe3a7634" }
 backend = "npm:@opencode/cli"
 specifiers = ["latest"]
 
