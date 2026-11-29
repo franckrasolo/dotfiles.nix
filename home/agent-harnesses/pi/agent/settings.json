@@ -5,7 +5,8 @@
     "https://github.com/ayghri/i-have-adhd",
     "git:github.com/DietrichGebert/ponytail",
     "git:github.com/obra/superpowers",
-    "npm:@ff-labs/pi-fff"
+    "npm:@ff-labs/pi-fff",
+    "npm:pi-open-code-review"
   ],
   "defaultProvider": "opencode-go",
   "defaultModel": "deepseek-v4.1-flash",

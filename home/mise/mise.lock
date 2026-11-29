@@ -12,6 +12,17 @@ checksum = "sha256:868e62d9a9a710c33eafb453ca7fc41b72acbc871e3023cd5e7d9b8ea3a6d
 url = "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.13.3_Darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/Gaurav-Gosain/tuios/releases/assets/756007228"
 
+[[tools."aqua:alibaba/open-code-review"]]
+version = "1.14.4"
+backend = "aqua:alibaba/open-code-review"
+specifiers = ["latest"]
+
+[tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
+checksum = "sha256:ede097e99b36ddadf1360de1ed745e401f805ca0a63d0b76a4c80a9f22d5a10c"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.4/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/794002825"
+provenance = "github-attestations"
+
 [[tools."aqua:gastownhall/beads"]]
 version = "1.3.4"
 backend = "aqua:gastownhall/beads"

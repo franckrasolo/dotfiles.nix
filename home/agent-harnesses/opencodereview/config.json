@@ -1,0 +1,23 @@
+{
+  "provider": "opencode-go",
+  "model": "deepseek-v4.1-flash",
+
+  "effort": "high",
+  "language": "English",
+  "max_tokens": 400000,
+
+  "custom_providers": {
+    "opencode-go": {
+      "url": "https://opencode.ai/inference/go/v1",
+      "protocol": "openai",
+      "api_key_cmd": "fnox get OPENCODE_API_KEY",
+      "model": "deepseek-v4.1-flash",
+      "models": ["deepseek-v4.1-flash"],
+      "extra_headers": {
+        "User-Agent": "open-code-review/1.0",
+        "x-opencode-session": "{ocr_session_key}"
+      },
+      "timeout_sec": 900
+    }
+  }
+}

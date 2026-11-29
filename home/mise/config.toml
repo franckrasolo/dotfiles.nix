@@ -136,6 +136,23 @@ postinstall = """
   herdr plugin install crierr/herdr-arrange --yes
 """
 
+[tools."aqua:alibaba/open-code-review"]
+version = "latest"
+depends = ["github:can1357/oh-my-pi", "opencode", "pi"]
+postinstall = """
+  ocr completion zsh >| $XDG_CACHE_HOME/zsh/completions/_ocr.zsh
+
+  omp plugin install --force npm:pi-open-code-review
+  pi install npm:pi-open-code-review
+
+  # integration with OpenCode v2
+  curl -fsSL \
+    https://raw.githubusercontent.com/alibaba/open-code-review/main/plugins/open-code-review/opencode/open-code-review.ts \
+    --output "${XDG_CONFIG_HOME}/opencode/plugins/open-code-review.ts""
+
+  npm install @opencode-ai/plugin @opencode/plugin@beta
+"""
+
 [tools."aqua:Gaurav-Gosain/tuios"]
 version = "latest"
 depends = ["github:can1357/oh-my-pi", "opencode", "pi"]
