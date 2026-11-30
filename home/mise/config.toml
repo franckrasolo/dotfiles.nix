@@ -67,17 +67,6 @@ postinstall = "tv completions zsh >| $XDG_CACHE_HOME/zsh/completions/_tv.zsh"
 version = "latest"
 postinstall = "usage --completions zsh >| $XDG_CACHE_HOME/zsh/completions/_usage.zsh"
 
-[tools.worktrunk]
-version = "latest"
-depends = ["oh-my-pi", "opencode", "pi"]
-postinstall = """
-  wt config shell init zsh >| $XDG_CACHE_HOME/zsh/completions/_wt.zsh
-
-  wt config plugins omp install --yes
-  wt config plugins opencode install --yes
-  wt config plugins pi install --yes
-"""
-
 [tools.opencode]
 version = "latest"
 allow_builds = ["@opencode/cli"]
@@ -162,6 +151,17 @@ postinstall = """
   tuios integration install omp
   tuios integration install opencode
   tuios integration install pi
+"""
+
+[tools.worktrunk]
+version = "latest"
+depends = ["oh-my-pi", "opencode", "pi"]
+postinstall = """
+  wt config shell init zsh >| $XDG_CACHE_HOME/zsh/completions/_wt.zsh
+
+  wt config plugins omp install --yes
+  wt config plugins opencode install --yes
+  wt config plugins pi install --yes
 """
 
 [tools."github:zeroclaw-labs/zeroclaw"]
