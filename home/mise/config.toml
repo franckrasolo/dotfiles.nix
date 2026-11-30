@@ -127,7 +127,7 @@ postinstall = """
 
 [tools."aqua:alibaba/open-code-review"]
 version = "latest"
-depends = ["oh-my-pi", "opencode", "pi"]
+depends = ["node", "oh-my-pi", "opencode", "pi"]
 postinstall = """
   ocr completion zsh >| $XDG_CACHE_HOME/zsh/completions/_ocr.zsh
 
