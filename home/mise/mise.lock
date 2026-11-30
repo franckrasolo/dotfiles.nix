@@ -3,14 +3,14 @@
 lockfile_version = 4
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.14.4"
+version = "1.14.5"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:ede097e99b36ddadf1360de1ed745e401f805ca0a63d0b76a4c80a9f22d5a10c"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.4/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/794002825"
+checksum = "sha256:191ed975393ae3ff54580cd67ff516f08d5745b0b4f0c2a62a0d20daff0f9b60"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.5/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/812824453"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
@@ -97,14 +97,14 @@ url = "https://github.com/RivoLink/leaf/releases/download/1.29.3/leaf-macos-arm6
 url_api = "https://api.github.com/repos/RivoLink/leaf/releases/assets/741098140"
 
 [[tools."github:vladkens/macmon"]]
-version = "0.12.1"
+version = "0.12.2"
 backend = "github:vladkens/macmon"
 specifiers = ["latest"]
 
 [tools."github:vladkens/macmon"."platforms.macos-arm64"]
-checksum = "sha256:93e37628f57023aaf51147d32aeead6fa7ba092bf85bda86581a78e826e0d6fb"
-url = "https://github.com/vladkens/macmon/releases/download/v0.12.1/macmon-v0.12.1-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/vladkens/macmon/releases/assets/784309355"
+checksum = "sha256:e54ba1424a36f1128d7a2c7aa2ca156768bef456b920902b5b4fc7f8e82ab711"
+url = "https://github.com/vladkens/macmon/releases/download/v0.12.2/macmon-v0.12.2-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/vladkens/macmon/releases/assets/810888548"
 provenance = "github-attestations"
 
 [[tools."github:zeroclaw-labs/zeroclaw"]]
