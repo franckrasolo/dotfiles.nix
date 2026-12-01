@@ -14,3 +14,4 @@ Jev <noreply@typesafe.ai>
 OMP <noreply@omp.sh>
 OpenCode <noreply@opencode.ai>
 Pi <noreply@pi.dev>
+Qwen4 Max <noreply@qwen.ai>
