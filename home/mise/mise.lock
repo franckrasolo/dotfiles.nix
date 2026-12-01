@@ -3,14 +3,14 @@
 lockfile_version = 4
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.14.5"
+version = "1.14.6"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:191ed975393ae3ff54580cd67ff516f08d5745b0b4f0c2a62a0d20daff0f9b60"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.5/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/812824453"
+checksum = "sha256:24d043eefd63dadfbf64b1dcc49eb3430bf63c518d6b4d7627985a4e5f0c87a8"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.6/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/816032995"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
@@ -25,14 +25,14 @@ url_api = "https://api.github.com/repos/gastownhall/beads/releases/assets/708961
 provenance = "github-attestations"
 
 [[tools."aqua:smol-machines/smolvm"]]
-version = "1.37.7"
+version = "1.38.0"
 backend = "aqua:smol-machines/smolvm"
 specifiers = ["latest"]
 
 [tools."aqua:smol-machines/smolvm"."platforms.macos-arm64"]
-checksum = "sha256:441c466b07543f605ea4aa70e2090d8a5a0de56e89a37ad9714952d1e25fe50c"
-url = "https://github.com/smol-machines/smolvm/releases/download/v1.37.7/smolvm-1.37.7-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/794107368"
+checksum = "sha256:896b6697b3c9ff0a24b6dc04eda5c7c04b4e795248a6108c286114c794de409e"
+url = "https://github.com/smol-machines/smolvm/releases/download/v1.38.0/smolvm-1.38.0-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/815019834"
 
 [[tools.aube]]
 version = "2.11.1"
