@@ -25,14 +25,14 @@ url_api = "https://api.github.com/repos/gastownhall/beads/releases/assets/708961
 provenance = "github-attestations"
 
 [[tools."aqua:smol-machines/smolvm"]]
-version = "1.38.0"
+version = "1.38.2"
 backend = "aqua:smol-machines/smolvm"
 specifiers = ["latest"]
 
 [tools."aqua:smol-machines/smolvm"."platforms.macos-arm64"]
-checksum = "sha256:896b6697b3c9ff0a24b6dc04eda5c7c04b4e795248a6108c286114c794de409e"
-url = "https://github.com/smol-machines/smolvm/releases/download/v1.38.0/smolvm-1.38.0-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/815019834"
+checksum = "sha256:0bde866ba6fbf832716237d665d440c9b1f739d6a093de703466febb333f66a1"
+url = "https://github.com/smol-machines/smolvm/releases/download/v1.38.2/smolvm-1.38.2-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/818359810"
 
 [[tools.aube]]
 version = "2.11.1"
@@ -155,14 +155,14 @@ backend = "nix:pkl-lsp"
 specifiers = ["latest"]
 
 [[tools.oh-my-pi]]
-version = "19.4.0"
+version = "19.4.1"
 backend = "github:can1357/oh-my-pi"
 specifiers = ["latest"]
 
 [tools.oh-my-pi."platforms.macos-arm64"]
-checksum = "sha256:67b2cce774bd353c4d402a6ea1710ca3050603feeec60c2ac54ad453514bea62"
-url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/omp-darwin-arm64"
-url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/813006025"
+checksum = "sha256:c8539978d3e7d82889252b170f1605b2ad1003315690a8c3568d1337958a1413"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/omp-darwin-arm64"
+url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/818723942"
 
 [[tools.opencode]]
 version = "2.4.3"
@@ -208,13 +208,13 @@ url = "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.
 url_api = "https://api.github.com/repos/Gaurav-Gosain/tuios/releases/assets/756007228"
 
 [[tools.usage]]
-version = "7.4.1"
+version = "7.5.0"
 backend = "packslip:github.com/jdx/usage"
 specifiers = ["latest"]
 
 [tools.usage."platforms.macos-arm64"]
-checksum = "sha256:c10054cc2649a25c9a88522f8c891166f3a3151fe2cd1b20ebde3194a938ae91"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-universal-apple-darwin.tar.gz"
+checksum = "sha256:f268ccc44afb585ff45235e14f2c1adbe74cec0d06fccdfdc12be60c6cfb70f0"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-universal-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
