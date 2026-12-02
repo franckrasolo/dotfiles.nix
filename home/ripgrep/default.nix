@@ -41,7 +41,7 @@ with pkgs.unstable; {
       # show the surrounding context
       #"--context=3"
 
-      "--color=auto"
+      "--color=always"
       "--multiline"
       "--type-add=web:*.{htm,html,css,sass,scss,js,jsx,ts}*"
 
