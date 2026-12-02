@@ -53,7 +53,7 @@ checksum = "sha256:248353ea41be39d5d2c1c67c7ce0ae4d1668966aacd0c5308464bc1be42f6
 url = "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_aarch64_mac_hotspot_25.0.5.1_2.tar.gz"
 
 [[tools.kotlin]]
-version = "2.4.21"
+version = "2.5.0"
 backend = "github:JetBrains/kotlin"
 specifiers = ["latest"]
 
@@ -61,9 +61,9 @@ specifiers = ["latest"]
 asset_pattern = "kotlin-compiler-*.zip"
 
 [tools.kotlin."platforms.macos-arm64"]
-checksum = "sha256:7cc140e76daf416a0424a5557f99afd7ca89ebd463ea1101261e3e01c33e75cd"
-url = "https://github.com/JetBrains/kotlin/releases/download/v2.4.21/kotlin-compiler-2.4.21.zip"
-url_api = "https://api.github.com/repos/JetBrains/kotlin/releases/assets/621287401"
+checksum = "sha256:eed3e0c994d7588d27f74e80c5623a97118006d78ed2c5bb756af97903815a27"
+url = "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-2.5.0.zip"
+url_api = "https://api.github.com/repos/JetBrains/kotlin/releases/assets/821634481"
 
 [[tools.node]]
 version = "26.14.0"

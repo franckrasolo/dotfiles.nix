@@ -3,14 +3,14 @@
 lockfile_version = 4
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.14.6"
+version = "1.14.7"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:24d043eefd63dadfbf64b1dcc49eb3430bf63c518d6b4d7627985a4e5f0c87a8"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.6/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/816032995"
+checksum = "sha256:54b9d52471179e51732fd93d1bf08e24bd2eabbc5102c3abead1b451977fd2ce"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.7/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/821573879"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
