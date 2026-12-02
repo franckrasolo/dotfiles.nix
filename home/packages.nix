@@ -110,7 +110,7 @@ let
     graphviz
     libwebp
     neo
-    plantuml-c4
+    plantuml
     termshot
     timg
   ];
