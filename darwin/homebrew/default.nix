@@ -38,12 +38,21 @@ in
 
     taps = map (tap: { name = tap; trusted = true; }) [
       "martido/homebrew-graph"
+
+      # required by `kiac gpu doctor`
+      "libkrun/krun"
+      "nirs/vmnet-helper"
     ];
 
     brews = [
       "elio"
       "headson"
       "taproom"
+
+      # required by `kiac gpu doctor`
+      "libkrun/krun/virglrenderer-krun"
+      "libkrun/krun/krunkit"
+      "vmnet-helper"
     ];
 
     casks = [
