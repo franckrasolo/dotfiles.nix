@@ -84,7 +84,7 @@ specifiers = ["latest"]
 repository = "github.com/vercel-labs/skills"
 
 [[tools."pypi:cisco-ai-skill-scanner"]]
-version = "2.3.2"
+version = "2.3.3"
 backend = "pypi:cisco-ai-skill-scanner"
 specifiers = ["latest"]
 
@@ -109,15 +109,14 @@ uv = { path = "locks/mise.local/pypi-termaid/0.14.1~53f1461d", digest = "sha256:
 extras = "rich,tui"
 
 [[tools.shellcheck]]
-version = "0.11.0"
+version = "0.12.0"
 backend = "aqua:koalaman/shellcheck"
 specifiers = ["latest"]
 
 [tools.shellcheck."platforms.macos-arm64"]
-checksum = "sha256:56affdd8de5527894dca6dc3d7e0a99a873b0f004d7aabc30ae407d3f48b0a79"
-checksum_source = "mise-versions"
-url = "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.darwin.aarch64.tar.xz"
-url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/279056932"
+checksum = "sha256:4ea9ce683eb2a3350fb87940161b0c2c15e5d98dff3f410860401c9c9664c11a"
+url = "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.darwin.aarch64.tar.xz"
+url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/825569010"
 
 [[tools.uv]]
 version = "0.13.12"
