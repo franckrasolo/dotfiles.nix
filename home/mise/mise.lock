@@ -155,14 +155,14 @@ backend = "nix:pkl-lsp"
 specifiers = ["latest"]
 
 [[tools.oh-my-pi]]
-version = "19.4.1"
+version = "19.4.2"
 backend = "github:can1357/oh-my-pi"
 specifiers = ["latest"]
 
 [tools.oh-my-pi."platforms.macos-arm64"]
-checksum = "sha256:c8539978d3e7d82889252b170f1605b2ad1003315690a8c3568d1337958a1413"
-url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/omp-darwin-arm64"
-url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/818723942"
+checksum = "sha256:5cc012eaac4ad9e59cb8f766e6f3f266a0245634cec15837b98eb29c9b3a26e2"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.2/omp-darwin-arm64"
+url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/827989773"
 
 [[tools.opencode]]
 version = "2.4.4"
