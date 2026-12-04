@@ -3,14 +3,14 @@
 lockfile_version = 4
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.14.8"
+version = "1.14.9"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:efde9b9a0555b9ac3ede6a2ec478d5581cb9a0338769339275e604a097ec3ac4"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.8/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/825382348"
+checksum = "sha256:53222825fdb51e722040e6146b86b889539341623c707a3976070f6e433f074f"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.9/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/830551243"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
@@ -25,23 +25,23 @@ url_api = "https://api.github.com/repos/gastownhall/beads/releases/assets/708961
 provenance = "github-attestations"
 
 [[tools."aqua:smol-machines/smolvm"]]
-version = "1.38.3"
+version = "1.39.4"
 backend = "aqua:smol-machines/smolvm"
 specifiers = ["latest"]
 
 [tools."aqua:smol-machines/smolvm"."platforms.macos-arm64"]
-checksum = "sha256:5e4feda7199447f39dfd2cc18b7d3bb9abeb7648e001e03e799cb1d025378f17"
-url = "https://github.com/smol-machines/smolvm/releases/download/v1.38.3/smolvm-1.38.3-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/827188495"
+checksum = "sha256:3b1bd88475231739f3a32010f40c7104b4a5b9d73f8bebed8b9c9e6e3883d40d"
+url = "https://github.com/smol-machines/smolvm/releases/download/v1.39.4/smolvm-1.39.4-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/837012278"
 
 [[tools.aube]]
-version = "2.11.2"
+version = "2.11.3"
 backend = "packslip:github.com/aubepkg/aube"
 specifiers = ["latest"]
 
 [tools.aube."platforms.macos-arm64"]
-checksum = "sha256:56a9483bfc7797b829218afd45e438410ca777124f49e9ab271af954c514ce70"
-url = "https://github.com/aubepkg/aube/releases/download/v2.11.2/aube-v2.11.2-aarch64-apple-darwin.tar.gz"
+checksum = "sha256:bfac496c07ade00cf22aa08276ceaf38d7e02ab6038807fe8516ec7149e4c691"
+url = "https://github.com/aubepkg/aube/releases/download/v2.11.3/aube-v2.11.3-aarch64-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/aubepkg/aube/.github/workflows/release.yml"
 repository_ids = { repository = "1214542327" }
 
@@ -155,18 +155,18 @@ backend = "nix:pkl-lsp"
 specifiers = ["latest"]
 
 [[tools.oh-my-pi]]
-version = "19.4.2"
+version = "19.4.4"
 backend = "github:can1357/oh-my-pi"
 specifiers = ["latest"]
 
 [tools.oh-my-pi."platforms.macos-arm64"]
-checksum = "sha256:5cc012eaac4ad9e59cb8f766e6f3f266a0245634cec15837b98eb29c9b3a26e2"
-url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.2/omp-darwin-arm64"
-url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/827989773"
+checksum = "sha256:6a1e00c7cfc55019e4dd064ce34e13743f3425d16dba672d035441e683571e5b"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.4/omp-darwin-arm64"
+url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/833562269"
 
 [[tools.opencode]]
-version = "2.4.4"
-aube = { path = "locks/opencode/2.4.4~009061c2", digest = "sha256:3ef149a94f29f2000fb949ceb87887e2dae1e67b219128d47e8f39c060209860" }
+version = "2.4.5"
+aube = { path = "locks/opencode/2.4.5~009061c2", digest = "sha256:ebf070cab132c572aeaea99ce815a645ec42461180261abb9c258c98c137a936" }
 backend = "npm:@opencode/cli"
 specifiers = ["latest"]
 
