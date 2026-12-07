@@ -25,14 +25,14 @@ url_api = "https://api.github.com/repos/gastownhall/beads/releases/assets/708961
 provenance = "github-attestations"
 
 [[tools."aqua:smol-machines/smolvm"]]
-version = "1.40.1"
+version = "1.40.6"
 backend = "aqua:smol-machines/smolvm"
 specifiers = ["latest"]
 
 [tools."aqua:smol-machines/smolvm"."platforms.macos-arm64"]
-checksum = "sha256:fb513358dd6f81d45bef220bf55f64ed1b7aaaf9e9e2af7d90238a5f5c0bf69e"
-url = "https://github.com/smol-machines/smolvm/releases/download/v1.40.1/smolvm-1.40.1-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/842685066"
+checksum = "sha256:53ef654be9d0cc599491d447326e70624adb637c4870dbb8dc3162db0d4748dd"
+url = "https://github.com/smol-machines/smolvm/releases/download/v1.40.6/smolvm-1.40.6-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/849365464"
 
 [[tools.aube]]
 version = "2.11.3"
@@ -55,13 +55,13 @@ checksum = "sha256:b5d6bc2e13caf14e57c89661e89efd073ff16165b41bfe43882616410609c
 url = "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-aarch64.zip"
 
 [[tools.fnox]]
-version = "1.51.0"
+version = "1.52.0"
 backend = "packslip:github.com/jdx/fnox"
 specifiers = ["latest"]
 
 [tools.fnox."platforms.macos-arm64"]
-checksum = "sha256:1e76b65cdb5416b689b80269da1b3e08306064cac057cab527368d47f15ef299"
-url = "https://github.com/jdx/fnox/releases/download/v1.51.0/fnox-aarch64-apple-darwin.tar.gz"
+checksum = "sha256:f8fbacf2a5e932c2844c56144ca21749a15add92d44505cd1bf53ae6e675870f"
+url = "https://github.com/jdx/fnox/releases/download/v1.52.0/fnox-aarch64-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
@@ -155,31 +155,26 @@ backend = "nix:pkl-lsp"
 specifiers = ["latest"]
 
 [[tools.oh-my-pi]]
-version = "19.4.7"
+version = "19.4.9"
 backend = "github:can1357/oh-my-pi"
 specifiers = ["latest"]
 
 [tools.oh-my-pi."platforms.macos-arm64"]
-checksum = "sha256:66e1c2ce221826f0b684eb4e4e1c412eac119de7da5b6541c296450d63b18fa9"
-url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.7/omp-darwin-arm64"
-url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/842430678"
+checksum = "sha256:ed141c10212420d54b5648db8aa6464c6e45784be8e773cace2f6db6299a2682"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-darwin-arm64"
+url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/848537166"
 
 [[tools.opencode]]
-version = "2.4.5"
+version = "2.4.6"
+aube = { path = "locks/opencode/2.4.6~009061c2", digest = "sha256:74babfc7fc91d56cd70df49feb7860a3ca2e5e18d978ef8b28a3b8c78c35ca80" }
 backend = "npm:@opencode/cli"
 specifiers = ["latest"]
 
 [tools.opencode.options]
-version_prefix = "v"
+allow_builds = '["@opencode/cli"]'
 
 [tools.opencode.provenance]
 repository = "github.com/anomalyco/opencode"
-
-[tools.opencode."platforms.macos-arm64"]
-checksum = "sha256:97077ee772f5ec5f6a5ab9c8365b1022c3fe83368f4aec83d38eb544dfb3400e"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-darwin-arm64.zip"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/834488957"
-provenance = "github-attestations"
 
 [[tools.pi]]
 version = "1.8.0"
@@ -224,12 +219,12 @@ signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-c
 repository_ids = { repository = "677629099" }
 
 [[tools.worktrunk]]
-version = "0.83.0"
+version = "0.84.0"
 backend = "packslip:github.com/max-sixty/worktrunk"
 specifiers = ["latest"]
 
 [tools.worktrunk."platforms.macos-arm64"]
-checksum = "sha256:5e489089672b553b6277595875ef3479df011755153021c84def90eddaeef7b8"
-url = "https://github.com/max-sixty/worktrunk/releases/download/v0.83.0/worktrunk-aarch64-apple-darwin.tar.xz"
+checksum = "sha256:ab996216f12c57803a791cdd94b19b46bc3110c9ae09149512be82bac9f8bed6"
+url = "https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-aarch64-apple-darwin.tar.xz"
 signer = "sigstore-oidc:https://github.com/max-sixty/worktrunk/.github/workflows/release.yaml"
 repository_ids = { repository = "1078528927" }
