@@ -24,13 +24,13 @@ url = "https://github.com/chrishrb/go-grip/releases/download/v0.11.0/go-grip-v0.
 url_api = "https://api.github.com/repos/chrishrb/go-grip/releases/assets/688689821"
 
 [[tools.go]]
-version = "1.27.4"
+version = "1.27.5"
 backend = "core:go"
 specifiers = ["latest"]
 
 [tools.go."platforms.macos-arm64"]
-checksum = "sha256:91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4"
-url = "https://dl.google.com/go/go1.27.4.darwin-arm64.tar.gz"
+checksum = "sha256:fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0"
+url = "https://dl.google.com/go/go1.27.5.darwin-arm64.tar.gz"
 
 [[tools.jactionlint]]
 version = "2.7.1"
@@ -66,13 +66,13 @@ url = "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compi
 url_api = "https://api.github.com/repos/JetBrains/kotlin/releases/assets/821634481"
 
 [[tools.node]]
-version = "26.14.0"
+version = "26.15.0"
 backend = "core:node"
 specifiers = ["lts"]
 
 [tools.node."platforms.macos-arm64"]
-checksum = "sha256:1c65aaa7d4f1a86e3448f09c536ea45f6e23e2ef472390eee080e9a8deb9a1fe"
-url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz"
+checksum = "sha256:6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406"
+url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz"
 
 [[tools."npm:skills"]]
 version = "1.10.1"
@@ -92,7 +92,7 @@ specifiers = ["latest"]
 uvx_args = "--prerelease allow"
 
 [[tools."pypi:omnigent"]]
-version = "0.24.0"
+version = "0.25.0"
 backend = "pypi:omnigent"
 specifiers = ["latest"]
 
