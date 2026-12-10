@@ -3,36 +3,36 @@
 lockfile_version = 5
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.14.10"
+version = "1.14.11"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:46b1ede86557eec930968765a87ea6c82c9de86c0a8659823845d2f9fdad40da"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.10/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/854817693"
+checksum = "sha256:9a52dc02b60cce48667041a8cb45326b3acbb20b6a8e73f19d4e5fee722bf3fa"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.11/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/860225846"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
-version = "1.3.4"
+version = "1.4.0"
 backend = "aqua:gastownhall/beads"
 specifiers = ["latest"]
 
 [tools."aqua:gastownhall/beads"."platforms.macos-arm64"]
-checksum = "sha256:b08a9c15bff80c42235f32946f94a6566a7d90944fe8afe45f3fd2f350596cdb"
-url = "https://github.com/gastownhall/beads/releases/download/v1.3.4/beads_1.3.4_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/gastownhall/beads/releases/assets/708961913"
+checksum = "sha256:2bb68c65ba44767c92c8958ad75faab36b0586da00825430c7fb0af252720039"
+url = "https://github.com/gastownhall/beads/releases/download/v1.4.0/beads_1.4.0_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/gastownhall/beads/releases/assets/862166192"
 provenance = "github-attestations"
 
 [[tools."aqua:smol-machines/smolvm"]]
-version = "1.40.8"
+version = "1.40.12"
 backend = "aqua:smol-machines/smolvm"
 specifiers = ["latest"]
 
 [tools."aqua:smol-machines/smolvm"."platforms.macos-arm64"]
-checksum = "sha256:b3482fd1699bc773e835cf44dee1d389370ce8642cdcb76eae65aab98828d69a"
-url = "https://github.com/smol-machines/smolvm/releases/download/v1.40.8/smolvm-1.40.8-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/853013175"
+checksum = "sha256:d0530e41d6a9d0641019ccaa4f905fb45d4215924991856c9178cb66cf41de34"
+url = "https://github.com/smol-machines/smolvm/releases/download/v1.40.12/smolvm-1.40.12-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/861763338"
 
 [[tools.aube]]
 version = "2.11.3"
@@ -155,14 +155,14 @@ backend = "nix:pkl-lsp"
 specifiers = ["latest"]
 
 [[tools.oh-my-pi]]
-version = "19.4.9"
+version = "19.4.11"
 backend = "github:can1357/oh-my-pi"
 specifiers = ["latest"]
 
 [tools.oh-my-pi."platforms.macos-arm64"]
-checksum = "sha256:ed141c10212420d54b5648db8aa6464c6e45784be8e773cace2f6db6299a2682"
-url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-darwin-arm64"
-url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/848537166"
+checksum = "sha256:b2cb2aed409ab30401184704272f90d4d924cc0b0f8f51867a182d90df60c5a5"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.11/omp-darwin-arm64"
+url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/858993876"
 
 [[tools.opencode]]
 version = "2.5.1"
@@ -177,14 +177,14 @@ allow_builds = '["@opencode/cli"]'
 repository = "github.com/anomalyco/opencode"
 
 [[tools.pi]]
-version = "1.8.0"
+version = "1.9.0"
 backend = "aqua:earendil-works/pi"
 specifiers = ["latest"]
 
 [tools.pi."platforms.macos-arm64"]
-checksum = "sha256:d5e34f47eea56ec0aad6ef1a3bebb7256dc33392cae5b642f51a35a8443604c4"
-url = "https://github.com/earendil-works/pi/releases/download/v1.8.0/pi-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/827051933"
+checksum = "sha256:44f7e12c56ab2e444014dfc1ac5356be074f035d581da2b308514216aa2d38b9"
+url = "https://github.com/earendil-works/pi/releases/download/v1.9.0/pi-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/857194988"
 
 [[tools.television]]
 version = "0.15.9"
