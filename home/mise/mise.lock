@@ -166,15 +166,20 @@ url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/8589938
 
 [[tools.opencode]]
 version = "2.5.1"
-aube = { path = "locks/opencode/2.5.1~009061c2", digest = "sha256:cdef6311b7fdb8e470b127393d6702347b03447a48d2e999d5dee4af9aac70e6" }
-backend = "npm:@opencode/cli"
+backend = "github:anomalyco/opencode"
 specifiers = ["latest"]
 
 [tools.opencode.options]
-allow_builds = '["@opencode/cli"]'
+version_prefix = "v"
 
 [tools.opencode.provenance]
 repository = "github.com/anomalyco/opencode"
+
+[tools.opencode."platforms.macos-arm64"]
+checksum = "sha256:f24bb17c7176a9064827b5098d953583aed4df89b01432ae99abfe3e6068e5ca"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-darwin-arm64.zip"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/857158331"
+provenance = "github-attestations"
 
 [[tools.pi]]
 version = "1.9.0"
