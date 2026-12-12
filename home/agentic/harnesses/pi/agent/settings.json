@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.9.0",
+  "lastChangelogVersion": "1.10.0",
   "theme": "dark",
   "packages": [
     "https://github.com/ayghri/i-have-adhd",
@@ -15,5 +15,6 @@
     "opencode-go/deepseek-v4.1-flash": "low"
   },
   "quietStartup": true,
-  "hideThinkingBlock": true
+  "hideThinkingBlock": true,
+  "radiusIntroShown": true
 }

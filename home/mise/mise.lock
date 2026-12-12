@@ -3,14 +3,14 @@
 lockfile_version = 5
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.14.11"
+version = "1.14.12"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:9a52dc02b60cce48667041a8cb45326b3acbb20b6a8e73f19d4e5fee722bf3fa"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.11/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/860225846"
+checksum = "sha256:becdc7b7ac4de92b16836c5fbf01cb900e35cfb4262de77654379a2c51488033"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.12/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/868328654"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
@@ -25,14 +25,14 @@ url_api = "https://api.github.com/repos/gastownhall/beads/releases/assets/862166
 provenance = "github-attestations"
 
 [[tools."aqua:smol-machines/smolvm"]]
-version = "1.40.12"
+version = "1.41.0"
 backend = "aqua:smol-machines/smolvm"
 specifiers = ["latest"]
 
 [tools."aqua:smol-machines/smolvm"."platforms.macos-arm64"]
-checksum = "sha256:d0530e41d6a9d0641019ccaa4f905fb45d4215924991856c9178cb66cf41de34"
-url = "https://github.com/smol-machines/smolvm/releases/download/v1.40.12/smolvm-1.40.12-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/861763338"
+checksum = "sha256:e050611f1b34725849ef7636cb205c002d4de7540d4ac6680e7d62d07feba5c2"
+url = "https://github.com/smol-machines/smolvm/releases/download/v1.41.0/smolvm-1.41.0-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/868090587"
 
 [[tools.aube]]
 version = "2.11.3"
@@ -155,14 +155,14 @@ backend = "nix:pkl-lsp"
 specifiers = ["latest"]
 
 [[tools.oh-my-pi]]
-version = "19.4.11"
+version = "19.5.1"
 backend = "github:can1357/oh-my-pi"
 specifiers = ["latest"]
 
 [tools.oh-my-pi."platforms.macos-arm64"]
-checksum = "sha256:b2cb2aed409ab30401184704272f90d4d924cc0b0f8f51867a182d90df60c5a5"
-url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.11/omp-darwin-arm64"
-url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/858993876"
+checksum = "sha256:1aed978fbff8fe8e735f0be59574be14ed9731037dfce09c16c9470ca974401f"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.5.1/omp-darwin-arm64"
+url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/866560304"
 
 [[tools.opencode]]
 version = "2.5.1"
@@ -182,14 +182,14 @@ url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/85715
 provenance = "github-attestations"
 
 [[tools.pi]]
-version = "1.9.0"
+version = "1.10.0"
 backend = "aqua:earendil-works/pi"
 specifiers = ["latest"]
 
 [tools.pi."platforms.macos-arm64"]
-checksum = "sha256:44f7e12c56ab2e444014dfc1ac5356be074f035d581da2b308514216aa2d38b9"
-url = "https://github.com/earendil-works/pi/releases/download/v1.9.0/pi-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/857194988"
+checksum = "sha256:f62b267c3f5a47b5cf2c560f883b599f530be1729e5a33b4df4769e9b32b1f8f"
+url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/867551054"
 
 [[tools.television]]
 version = "0.15.9"
