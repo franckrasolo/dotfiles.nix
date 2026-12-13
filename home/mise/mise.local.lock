@@ -33,13 +33,13 @@ checksum = "sha256:fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d
 url = "https://dl.google.com/go/go1.27.5.darwin-arm64.tar.gz"
 
 [[tools.jactionlint]]
-version = "2.7.1"
+version = "2.7.2"
 backend = "packslip:github.com/jdx/jactionlint"
 specifiers = ["latest"]
 
 [tools.jactionlint."platforms.macos-arm64"]
-checksum = "sha256:963e891df3b04f4144ce1add18fcb3e7d54d2b56c9d8f2f4546eaadd29960bd7"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.7.1/jactionlint_2.7.1_darwin_arm64.tar.gz"
+checksum = "sha256:f7bc3de68558806d455a986b453a5c8a00181320199aff81e1888b2baddb6f08"
+url = "https://github.com/jdx/jactionlint/releases/download/v2.7.2/jactionlint_2.7.2_darwin_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/jactionlint/.github/workflows/release.yaml"
 repository_ids = { repository = "1404951382" }
 
@@ -75,8 +75,8 @@ checksum = "sha256:6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be
 url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz"
 
 [[tools."npm:skills"]]
-version = "1.10.1"
-aube = { path = "locks/mise.local/npm-skills/1.10.1", digest = "sha256:ba1c271c03579543a79a5f4fe306496018ea6b198ac9827d11584331f124c272" }
+version = "1.11.0"
+aube = { path = "locks/mise.local/npm-skills/1.11.0", digest = "sha256:35a252769ffbb33532ecd4c6b15bdc108b73f8b17040b8cef5b11755ae9ad211" }
 backend = "npm:skills"
 specifiers = ["latest"]
 

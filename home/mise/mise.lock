@@ -25,14 +25,14 @@ url_api = "https://api.github.com/repos/gastownhall/beads/releases/assets/862166
 provenance = "github-attestations"
 
 [[tools."aqua:smol-machines/smolvm"]]
-version = "1.41.0"
+version = "1.41.1"
 backend = "aqua:smol-machines/smolvm"
 specifiers = ["latest"]
 
 [tools."aqua:smol-machines/smolvm"."platforms.macos-arm64"]
-checksum = "sha256:e050611f1b34725849ef7636cb205c002d4de7540d4ac6680e7d62d07feba5c2"
-url = "https://github.com/smol-machines/smolvm/releases/download/v1.41.0/smolvm-1.41.0-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/868090587"
+checksum = "sha256:90cbaeef1e89403c3cba8e3219269f9f3709c83990fcea9e0015ab5a106f1060"
+url = "https://github.com/smol-machines/smolvm/releases/download/v1.41.1/smolvm-1.41.1-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/872999730"
 
 [[tools.aube]]
 version = "2.11.3"
@@ -76,14 +76,14 @@ url = "https://github.com/edden27/dog/releases/download/v0.1.1/dog-macos-arm64.t
 url_api = "https://api.github.com/repos/edden27/dog/releases/assets/604738270"
 
 [[tools."github:qu8n/mddog"]]
-version = "1.15.0"
+version = "1.15.1"
 backend = "github:qu8n/mddog"
 specifiers = ["latest"]
 
 [tools."github:qu8n/mddog"."platforms.macos-arm64"]
-checksum = "sha256:5af240b76f4b81aea520358cef90da20996007e5d4e71b0808c16805dffef9c6"
-url = "https://github.com/qu8n/mddog/releases/download/v1.15.0/mdd-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/qu8n/mddog/releases/assets/858516468"
+checksum = "sha256:041f8668ff5acb56fc857f065566336022d1b7bce4fc30ab02e957c948a48621"
+url = "https://github.com/qu8n/mddog/releases/download/v1.15.1/mdd-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/qu8n/mddog/releases/assets/875559986"
 
 [[tools."github:remotemobprogramming/mob"]]
 version = "5.4.4"
@@ -118,14 +118,14 @@ url_api = "https://api.github.com/repos/vladkens/macmon/releases/assets/81088854
 provenance = "github-attestations"
 
 [[tools."github:zeroclaw-labs/zeroclaw"]]
-version = "0.9.0"
+version = "0.9.1"
 backend = "github:zeroclaw-labs/zeroclaw"
 specifiers = ["latest"]
 
 [tools."github:zeroclaw-labs/zeroclaw"."platforms.macos-arm64"]
-checksum = "sha256:c6f15e56babdb84935135551b4562b3f2c4ef20149fab3d8ab571c4cb3ae8422"
-url = "https://github.com/zeroclaw-labs/zeroclaw/releases/download/v0.9.0/zeroclaw-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/zeroclaw-labs/zeroclaw/releases/assets/737683773"
+checksum = "sha256:97594479191b50e0b47b6b3db6f7e7ac3ad812b982a79a82a8c7596b166309c0"
+url = "https://github.com/zeroclaw-labs/zeroclaw/releases/download/v0.9.1/zeroclaw-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/zeroclaw-labs/zeroclaw/releases/assets/876095057"
 provenance = "github-attestations"
 
 [[tools."github:zjrosen/perles"]]
@@ -165,14 +165,14 @@ backend = "nix:pkl-lsp"
 specifiers = ["latest"]
 
 [[tools.oh-my-pi]]
-version = "19.5.1"
+version = "19.6.0"
 backend = "github:can1357/oh-my-pi"
 specifiers = ["latest"]
 
 [tools.oh-my-pi."platforms.macos-arm64"]
-checksum = "sha256:1aed978fbff8fe8e735f0be59574be14ed9731037dfce09c16c9470ca974401f"
-url = "https://github.com/can1357/oh-my-pi/releases/download/v19.5.1/omp-darwin-arm64"
-url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/866560304"
+checksum = "sha256:7766357b8afc38f3954371b4f873aad4cab09b85c441713bada035c3ad37e453"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.6.0/omp-darwin-arm64"
+url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/872652415"
 
 [[tools.opencode]]
 version = "2.5.1"
@@ -234,12 +234,12 @@ signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-c
 repository_ids = { repository = "677629099" }
 
 [[tools.worktrunk]]
-version = "0.84.0"
+version = "0.85.1"
 backend = "packslip:github.com/max-sixty/worktrunk"
 specifiers = ["latest"]
 
 [tools.worktrunk."platforms.macos-arm64"]
-checksum = "sha256:ab996216f12c57803a791cdd94b19b46bc3110c9ae09149512be82bac9f8bed6"
-url = "https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-aarch64-apple-darwin.tar.xz"
+checksum = "sha256:58e5182d116be12fd9b2d7a7b2393a8de06154ef03e3fa2aa9b3e9619995eb53"
+url = "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-aarch64-apple-darwin.tar.xz"
 signer = "sigstore-oidc:https://github.com/max-sixty/worktrunk/.github/workflows/release.yaml"
 repository_ids = { repository = "1078528927" }
