@@ -75,6 +75,16 @@ checksum = "sha256:1ec2df6ef7413f421458089983f3e1c359e7f180a19856c7929a83bb3bb12
 url = "https://github.com/edden27/dog/releases/download/v0.1.1/dog-macos-arm64.tar.gz"
 url_api = "https://api.github.com/repos/edden27/dog/releases/assets/604738270"
 
+[[tools."github:qu8n/mddog"]]
+version = "1.15.0"
+backend = "github:qu8n/mddog"
+specifiers = ["latest"]
+
+[tools."github:qu8n/mddog"."platforms.macos-arm64"]
+checksum = "sha256:5af240b76f4b81aea520358cef90da20996007e5d4e71b0808c16805dffef9c6"
+url = "https://github.com/qu8n/mddog/releases/download/v1.15.0/mdd-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/qu8n/mddog/releases/assets/858516468"
+
 [[tools."github:remotemobprogramming/mob"]]
 version = "5.4.4"
 backend = "github:remotemobprogramming/mob"
