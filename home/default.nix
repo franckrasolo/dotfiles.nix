@@ -2,7 +2,7 @@
 
 {
   imports = [
-    ./agent-harnesses
+    ./agentic
     ./file-managers
     ./infra
     ./multiplexers
