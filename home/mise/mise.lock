@@ -3,14 +3,14 @@
 lockfile_version = 5
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.14.12"
+version = "1.14.13"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:becdc7b7ac4de92b16836c5fbf01cb900e35cfb4262de77654379a2c51488033"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.12/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/868328654"
+checksum = "sha256:d0bef78f25f0e072a695651918e4ab2459c5ed729ca285ae8eefb30bc770d1e8"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.13/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/878709875"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
@@ -165,14 +165,14 @@ backend = "nix:pkl-lsp"
 specifiers = ["latest"]
 
 [[tools.oh-my-pi]]
-version = "19.6.0"
+version = "19.6.1"
 backend = "github:can1357/oh-my-pi"
 specifiers = ["latest"]
 
 [tools.oh-my-pi."platforms.macos-arm64"]
-checksum = "sha256:7766357b8afc38f3954371b4f873aad4cab09b85c441713bada035c3ad37e453"
-url = "https://github.com/can1357/oh-my-pi/releases/download/v19.6.0/omp-darwin-arm64"
-url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/872652415"
+checksum = "sha256:3c29857a594fd5ebbc56520ca95e6d3ee6f2265733b3d557706e7f19e047a190"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.6.1/omp-darwin-arm64"
+url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/878345818"
 
 [[tools.opencode]]
 version = "2.5.1"
