@@ -184,7 +184,7 @@ with pkgs.unstable;
   };
 
   home.packages = [
-    tmuxp
+    pkgs.tmuxp
     tmux-xpanes
   ];
 
