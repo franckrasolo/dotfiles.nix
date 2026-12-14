@@ -103,8 +103,10 @@ postinstall = """
 
 [tools.pi]
 version = "latest"
-depends = ["node"]
+depends = ["bun", "node"]
 postinstall = """
+  bunx pi-completion@latest zsh >| $XDG_CACHE_HOME/zsh/completions/_pi.zsh
+
   pi install npm:@ff-labs/pi-fff
 
   pi install https://github.com/ayghri/i-have-adhd

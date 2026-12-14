@@ -38,6 +38,10 @@ _cache_completion mise mise completion zsh
 _cache_completion ocr ocr completion zsh
 _cache_completion omp omp completions zsh
 _cache_completion opencode opencode --completions zsh
+
+_cache_completion pi bunx pi-completion@latest zsh
+compdef _pi pi
+
 _cache_completion pkl pkl shell-completion zsh
 _cache_completion smolvm smolvm completion zsh
 _cache_completion tuios tuios completion zsh
