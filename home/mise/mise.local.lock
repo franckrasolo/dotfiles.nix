@@ -92,7 +92,7 @@ specifiers = ["latest"]
 uvx_args = "--prerelease allow"
 
 [[tools."pypi:omnigent"]]
-version = "0.25.0"
+version = "0.26.0"
 backend = "pypi:omnigent"
 specifiers = ["latest"]
 

@@ -3,14 +3,14 @@
 lockfile_version = 5
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.14.13"
+version = "1.14.14"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:d0bef78f25f0e072a695651918e4ab2459c5ed729ca285ae8eefb30bc770d1e8"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.13/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/878709875"
+checksum = "sha256:5c7f0fc56cf007acd9fb4a86af80457de669b8a9700af8644fca1ea7e9f122b8"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.14/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/885198047"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
@@ -35,13 +35,13 @@ url = "https://github.com/smol-machines/smolvm/releases/download/v1.41.1/smolvm-
 url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/872999730"
 
 [[tools.aube]]
-version = "2.11.3"
+version = "2.12.0"
 backend = "packslip:github.com/aubepkg/aube"
 specifiers = ["latest"]
 
 [tools.aube."platforms.macos-arm64"]
-checksum = "sha256:bfac496c07ade00cf22aa08276ceaf38d7e02ab6038807fe8516ec7149e4c691"
-url = "https://github.com/aubepkg/aube/releases/download/v2.11.3/aube-v2.11.3-aarch64-apple-darwin.tar.gz"
+checksum = "sha256:1ed69913708d5f8a5aa45d7d4ad201d68d38c77e11d2bd1da4ba3baf7601bcc9"
+url = "https://github.com/aubepkg/aube/releases/download/v2.12.0/aube-v2.12.0-aarch64-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/aubepkg/aube/.github/workflows/release.yml"
 repository_ids = { repository = "1214542327" }
 
@@ -55,13 +55,13 @@ checksum = "sha256:b5d6bc2e13caf14e57c89661e89efd073ff16165b41bfe43882616410609c
 url = "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-aarch64.zip"
 
 [[tools.fnox]]
-version = "1.52.0"
+version = "1.53.0"
 backend = "packslip:github.com/jdx/fnox"
 specifiers = ["latest"]
 
 [tools.fnox."platforms.macos-arm64"]
-checksum = "sha256:f8fbacf2a5e932c2844c56144ca21749a15add92d44505cd1bf53ae6e675870f"
-url = "https://github.com/jdx/fnox/releases/download/v1.52.0/fnox-aarch64-apple-darwin.tar.gz"
+checksum = "sha256:84a6f3017d022f9d02b25da63da60e84d77fc0dae4cd737677f055798fe4b01a"
+url = "https://github.com/jdx/fnox/releases/download/v1.53.0/fnox-aarch64-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
@@ -129,14 +129,14 @@ url_api = "https://api.github.com/repos/zeroclaw-labs/zeroclaw/releases/assets/8
 provenance = "github-attestations"
 
 [[tools."github:zjrosen/perles"]]
-version = "0.9.0"
+version = "0.9.1"
 backend = "github:zjrosen/perles"
 specifiers = ["latest"]
 
 [tools."github:zjrosen/perles"."platforms.macos-arm64"]
-checksum = "sha256:fd125cf13408fdee9315729cc21c707706056d49846703c60aa34310c8cf94a3"
-url = "https://github.com/zjrosen/perles/releases/download/v0.9.0/perles_0.9.0_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/zjrosen/perles/releases/assets/699514657"
+checksum = "sha256:012940cc46fa306d5d142c8acf4efa628568e9d4d7e3f9f72366514b8486c045"
+url = "https://github.com/zjrosen/perles/releases/download/v0.9.1/perles_0.9.1_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/zjrosen/perles/releases/assets/882953048"
 
 [[tools.herdr]]
 version = "0.9.5"
