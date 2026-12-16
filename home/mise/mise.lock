@@ -3,14 +3,14 @@
 lockfile_version = 5
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.14.14"
+version = "1.14.15"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:5c7f0fc56cf007acd9fb4a86af80457de669b8a9700af8644fca1ea7e9f122b8"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.14/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/885198047"
+checksum = "sha256:10da495ae69c0b542a2fbdf9d6994847606d3e8042b18c66f385d925561be66a"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.15/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/896526878"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
@@ -25,23 +25,23 @@ url_api = "https://api.github.com/repos/gastownhall/beads/releases/assets/862166
 provenance = "github-attestations"
 
 [[tools."aqua:smol-machines/smolvm"]]
-version = "1.41.1"
+version = "1.41.4"
 backend = "aqua:smol-machines/smolvm"
 specifiers = ["latest"]
 
 [tools."aqua:smol-machines/smolvm"."platforms.macos-arm64"]
-checksum = "sha256:90cbaeef1e89403c3cba8e3219269f9f3709c83990fcea9e0015ab5a106f1060"
-url = "https://github.com/smol-machines/smolvm/releases/download/v1.41.1/smolvm-1.41.1-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/872999730"
+checksum = "sha256:6fa6289311995fce1701752bb46775191f95f57ed5a5b5be7f9182f016321941"
+url = "https://github.com/smol-machines/smolvm/releases/download/v1.41.4/smolvm-1.41.4-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/894960344"
 
 [[tools.aube]]
-version = "2.12.0"
+version = "2.12.1"
 backend = "packslip:github.com/aubepkg/aube"
 specifiers = ["latest"]
 
 [tools.aube."platforms.macos-arm64"]
-checksum = "sha256:1ed69913708d5f8a5aa45d7d4ad201d68d38c77e11d2bd1da4ba3baf7601bcc9"
-url = "https://github.com/aubepkg/aube/releases/download/v2.12.0/aube-v2.12.0-aarch64-apple-darwin.tar.gz"
+checksum = "sha256:0a08a2e44e9f693e1ebf467407d016f913afbceff4bf4edbeaa39f51acb93972"
+url = "https://github.com/aubepkg/aube/releases/download/v2.12.1/aube-v2.12.1-aarch64-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/aubepkg/aube/.github/workflows/release.yml"
 repository_ids = { repository = "1214542327" }
 
@@ -76,14 +76,14 @@ url = "https://github.com/edden27/dog/releases/download/v0.1.1/dog-macos-arm64.t
 url_api = "https://api.github.com/repos/edden27/dog/releases/assets/604738270"
 
 [[tools."github:qu8n/mddog"]]
-version = "1.15.1"
+version = "1.16.0"
 backend = "github:qu8n/mddog"
 specifiers = ["latest"]
 
 [tools."github:qu8n/mddog"."platforms.macos-arm64"]
-checksum = "sha256:041f8668ff5acb56fc857f065566336022d1b7bce4fc30ab02e957c948a48621"
-url = "https://github.com/qu8n/mddog/releases/download/v1.15.1/mdd-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/qu8n/mddog/releases/assets/875559986"
+checksum = "sha256:d4db07febec565e8002af48334c0d2b97aa0a331dc5d366e0a1c8a4c253505d5"
+url = "https://github.com/qu8n/mddog/releases/download/v1.16.0/mdd-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/qu8n/mddog/releases/assets/893865212"
 
 [[tools."github:remotemobprogramming/mob"]]
 version = "5.4.4"
@@ -96,25 +96,24 @@ url = "https://github.com/remotemobprogramming/mob/releases/download/v5.4.4/mob_
 url_api = "https://api.github.com/repos/remotemobprogramming/mob/releases/assets/762136412"
 
 [[tools."github:rivolink/leaf"]]
-version = "1.29.3"
+version = "1.29.4"
 backend = "github:rivolink/leaf"
 specifiers = ["latest"]
 
 [tools."github:rivolink/leaf"."platforms.macos-arm64"]
-checksum = "sha256:6df7dfa70a97315cff02b20cbec3edd4f40ea2188d02ee02948212bff52ae1af"
-checksum_source = "mise-versions"
-url = "https://github.com/RivoLink/leaf/releases/download/1.29.3/leaf-macos-arm64"
-url_api = "https://api.github.com/repos/RivoLink/leaf/releases/assets/741098140"
+checksum = "sha256:cd36ba33aa76da050565c04be99d958894e842ccc0b1b8248e01a53918ed4d78"
+url = "https://github.com/RivoLink/leaf/releases/download/1.29.4/leaf-macos-arm64"
+url_api = "https://api.github.com/repos/RivoLink/leaf/releases/assets/897319229"
 
 [[tools."github:vladkens/macmon"]]
-version = "0.12.2"
+version = "0.12.3"
 backend = "github:vladkens/macmon"
 specifiers = ["latest"]
 
 [tools."github:vladkens/macmon"."platforms.macos-arm64"]
-checksum = "sha256:e54ba1424a36f1128d7a2c7aa2ca156768bef456b920902b5b4fc7f8e82ab711"
-url = "https://github.com/vladkens/macmon/releases/download/v0.12.2/macmon-v0.12.2-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/vladkens/macmon/releases/assets/810888548"
+checksum = "sha256:257eb11b388e0c94a62c70951c38cb083b81290deec6ebc3ea4aa103bd1ea94c"
+url = "https://github.com/vladkens/macmon/releases/download/v0.12.3/macmon-v0.12.3-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/vladkens/macmon/releases/assets/891614334"
 provenance = "github-attestations"
 
 [[tools."github:zeroclaw-labs/zeroclaw"]]
@@ -149,14 +148,14 @@ url = "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-macos-aa
 url_api = "https://api.github.com/repos/herdrdev/herdr/releases/assets/640898230"
 
 [[tools.jscpd]]
-version = "5.4.3"
+version = "5.4.4"
 backend = "github:kucherenko/jscpd"
 specifiers = ["latest"]
 
 [tools.jscpd."platforms.macos-arm64"]
-checksum = "sha256:e119c4c5388118ad348a799c478589f7ad0fa707c0b7c819d6febc94f6f98522"
-url = "https://github.com/kucherenko/jscpd/releases/download/v5.4.3/jscpd-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/kucherenko/jscpd/releases/assets/723169096"
+checksum = "sha256:bf046985d3324b9a64a71a6b4fd0cafc1c1474a702a3c89db1da297665f038bd"
+url = "https://github.com/kucherenko/jscpd/releases/download/v5.4.4/jscpd-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/kucherenko/jscpd/releases/assets/896920162"
 provenance = "github-attestations"
 
 [[tools."nix:pkl-lsp"]]
@@ -165,17 +164,17 @@ backend = "nix:pkl-lsp"
 specifiers = ["latest"]
 
 [[tools.oh-my-pi]]
-version = "19.6.1"
+version = "19.7.1"
 backend = "github:can1357/oh-my-pi"
 specifiers = ["latest"]
 
 [tools.oh-my-pi."platforms.macos-arm64"]
-checksum = "sha256:3c29857a594fd5ebbc56520ca95e6d3ee6f2265733b3d557706e7f19e047a190"
-url = "https://github.com/can1357/oh-my-pi/releases/download/v19.6.1/omp-darwin-arm64"
-url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/878345818"
+checksum = "sha256:76f34ddc48efe4e11a209a64fab5ee81e74e7307fe3391da0694637fa9d7d507"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.7.1/omp-darwin-arm64"
+url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/894184887"
 
 [[tools.opencode]]
-version = "2.5.1"
+version = "2.6.3"
 backend = "github:anomalyco/opencode"
 specifiers = ["latest"]
 
@@ -186,9 +185,9 @@ version_prefix = "v"
 repository = "github.com/anomalyco/opencode"
 
 [tools.opencode."platforms.macos-arm64"]
-checksum = "sha256:f24bb17c7176a9064827b5098d953583aed4df89b01432ae99abfe3e6068e5ca"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-darwin-arm64.zip"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/857158331"
+checksum = "sha256:71c7051112ad19fe2d4ed7c4351fe5c77180a74cbe69372ab43ab3c65dfedf4e"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-darwin-arm64.zip"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/897745409"
 provenance = "github-attestations"
 
 [[tools.pi]]
