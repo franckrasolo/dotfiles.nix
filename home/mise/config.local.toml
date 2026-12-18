@@ -13,11 +13,11 @@ uv = "latest"
 "pypi:termaid" = { version = "latest", extras = ["rich", "tui"] }
 shellcheck = "latest"
 
-[tools.jactionlint]
+[tools.arbitre]
 version = "latest"
 workflow = "release.yaml"
 depends = "shellcheck"
-postinstall = "jactionlint --completion zsh >| $XDG_CACHE_HOME/zsh/completions/_jactionlint.zsh"
+postinstall = "arbitre --completion zsh >| $XDG_CACHE_HOME/zsh/completions/_arbitre.zsh"
 
 [tools.java]
 version = "temurin-25"
