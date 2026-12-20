@@ -15,7 +15,7 @@ shellcheck = "latest"
 
 [tools.arbitre]
 version = "latest"
-workflow = "release.yaml"
+workflow = "release-v3.yaml@refs/heads/main"
 depends = "shellcheck"
 postinstall = "arbitre --completion zsh >| $XDG_CACHE_HOME/zsh/completions/_arbitre.zsh"
 
