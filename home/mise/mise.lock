@@ -3,14 +3,14 @@
 lockfile_version = 5
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.14.15"
+version = "1.14.16"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:10da495ae69c0b542a2fbdf9d6994847606d3e8042b18c66f385d925561be66a"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.15/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/896526878"
+checksum = "sha256:d105426f2b3eac3246208f4002e14a827ba959ec10c7946e2cd284a93bbeb057"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.16/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/906298418"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
@@ -175,7 +175,7 @@ url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.4/omp-darwin-
 url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/904883417"
 
 [[tools.opencode]]
-version = "2.6.4"
+version = "2.6.5"
 backend = "github:anomalyco/opencode"
 specifiers = ["latest"]
 
@@ -186,9 +186,9 @@ version_prefix = "v"
 repository = "github.com/anomalyco/opencode"
 
 [tools.opencode."platforms.macos-arm64"]
-checksum = "sha256:48cf893a28a3df18c03a541a2174dfe35fd0cdb316ceb841544500bcfaafc197"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-darwin-arm64.zip"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/900783697"
+checksum = "sha256:a382e36fb99b01ef514c3320f570344c0ab40afbea54489eee70b8387e485081"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.6.5/opencode-darwin-arm64.zip"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/907763268"
 provenance = "github-attestations"
 
 [[tools.pi]]
