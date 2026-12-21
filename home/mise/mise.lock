@@ -3,45 +3,45 @@
 lockfile_version = 5
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.14.16"
+version = "1.14.17"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:d105426f2b3eac3246208f4002e14a827ba959ec10c7946e2cd284a93bbeb057"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.16/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/906298418"
+checksum = "sha256:8bbb00436f6be9e8899d2b1588c2855217f28e71592fbdb917a1fc9e9ae32125"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.17/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/915459672"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
-version = "1.4.0"
+version = "1.4.2"
 backend = "aqua:gastownhall/beads"
 specifiers = ["latest"]
 
 [tools."aqua:gastownhall/beads"."platforms.macos-arm64"]
-checksum = "sha256:2bb68c65ba44767c92c8958ad75faab36b0586da00825430c7fb0af252720039"
-url = "https://github.com/gastownhall/beads/releases/download/v1.4.0/beads_1.4.0_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/gastownhall/beads/releases/assets/862166192"
+checksum = "sha256:78456b1e8db1f77033b36237adcb77212c68882d57148eae7d530af0758e7673"
+url = "https://github.com/gastownhall/beads/releases/download/v1.4.2/beads_1.4.2_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/gastownhall/beads/releases/assets/917932479"
 provenance = "github-attestations"
 
 [[tools."aqua:smol-machines/smolvm"]]
-version = "1.42.0"
+version = "1.44.2"
 backend = "aqua:smol-machines/smolvm"
 specifiers = ["latest"]
 
 [tools."aqua:smol-machines/smolvm"."platforms.macos-arm64"]
-checksum = "sha256:7f9a4cb5ef230aa05b48f8740dc6082350c7bcf40ddf997e8cd0f4fbf2f41c53"
-url = "https://github.com/smol-machines/smolvm/releases/download/v1.42.0/smolvm-1.42.0-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/903396520"
+checksum = "sha256:48bb7e8431fbb00cd37b33eb9d8326eb81c6e9fa63c872f7b2e99747ea56be15"
+url = "https://github.com/smol-machines/smolvm/releases/download/v1.44.2/smolvm-1.44.2-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/918083353"
 
 [[tools.aube]]
-version = "2.12.1"
+version = "2.13.0"
 backend = "packslip:github.com/aubepkg/aube"
 specifiers = ["latest"]
 
 [tools.aube."platforms.macos-arm64"]
-checksum = "sha256:0a08a2e44e9f693e1ebf467407d016f913afbceff4bf4edbeaa39f51acb93972"
-url = "https://github.com/aubepkg/aube/releases/download/v2.12.1/aube-v2.12.1-aarch64-apple-darwin.tar.gz"
+checksum = "sha256:12ab006bda53f7f15cebefcd2327771e37ec747c3237fb71c93c8df54babb891"
+url = "https://github.com/aubepkg/aube/releases/download/v2.13.0/aube-v2.13.0-aarch64-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/aubepkg/aube/.github/workflows/release.yml"
 repository_ids = { repository = "1214542327" }
 
@@ -129,14 +129,14 @@ url_api = "https://api.github.com/repos/zeroclaw-labs/zeroclaw/releases/assets/8
 provenance = "github-attestations"
 
 [[tools."github:zjrosen/perles"]]
-version = "0.9.1"
+version = "0.9.2"
 backend = "github:zjrosen/perles"
 specifiers = ["latest"]
 
 [tools."github:zjrosen/perles"."platforms.macos-arm64"]
-checksum = "sha256:012940cc46fa306d5d142c8acf4efa628568e9d4d7e3f9f72366514b8486c045"
-url = "https://github.com/zjrosen/perles/releases/download/v0.9.1/perles_0.9.1_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/zjrosen/perles/releases/assets/882953048"
+checksum = "sha256:c47bb643d8b997dd6f9b079ad46b3d053830a4949016cd934f47163960b2f9ed"
+url = "https://github.com/zjrosen/perles/releases/download/v0.9.2/perles_0.9.2_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/zjrosen/perles/releases/assets/908883898"
 
 [[tools.herdr]]
 version = "0.9.5"
@@ -164,18 +164,23 @@ version = "0.8.0"
 backend = "nix:pkl-lsp"
 specifiers = ["latest"]
 
+[tools."nix:pkl-lsp"."platforms.macos-arm64"]
+checksum = "sha256:4fc29407bd284cb0fd7e37823f4c92da03550f81625533daae7154b59cb8da82"
+url = "https://github.com/NixOS/nixpkgs/archive/dd3cfcafd3168dacca0c76edcb40f60247041ade.tar.gz"
+nix_record = "nixpkgs-v1-sha256:6e7f0981005cee673a003474359c22ed136468dd86b853bd0be806e4aea25785"
+
 [[tools.oh-my-pi]]
-version = "19.8.4"
+version = "19.8.8"
 backend = "github:can1357/oh-my-pi"
 specifiers = ["latest"]
 
 [tools.oh-my-pi."platforms.macos-arm64"]
-checksum = "sha256:cf46730001de879bbceafdfbd7f1d915bf09ba3be5df55bb8c8eee8b42687bc8"
-url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.4/omp-darwin-arm64"
-url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/904883417"
+checksum = "sha256:15df795bb7a5220d33936df5c3696826a134e110a580d38bce32703a4bc3d8ad"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.8/omp-darwin-arm64"
+url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/918066309"
 
 [[tools.opencode]]
-version = "2.6.5"
+version = "2.6.6"
 backend = "github:anomalyco/opencode"
 specifiers = ["latest"]
 
@@ -186,9 +191,9 @@ version_prefix = "v"
 repository = "github.com/anomalyco/opencode"
 
 [tools.opencode."platforms.macos-arm64"]
-checksum = "sha256:a382e36fb99b01ef514c3320f570344c0ab40afbea54489eee70b8387e485081"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.6.5/opencode-darwin-arm64.zip"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/907763268"
+checksum = "sha256:bb743972e90a818371c432e7076646b7fb2872b94c8b3ebd31717de4c636253d"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-darwin-arm64.zip"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/909541954"
 provenance = "github-attestations"
 
 [[tools.pi]]
@@ -223,13 +228,13 @@ url = "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.
 url_api = "https://api.github.com/repos/Gaurav-Gosain/tuios/releases/assets/756007228"
 
 [[tools.usage]]
-version = "7.6.1"
+version = "7.7.0"
 backend = "packslip:github.com/jdx/usage"
 specifiers = ["latest"]
 
 [tools.usage."platforms.macos-arm64"]
-checksum = "sha256:40e56f0eaccb34d369d45dd576e0c3eccfd1a1f9aae0272403610c530df879a2"
-url = "https://github.com/jdx/usage/releases/download/v7.6.1/usage-universal-apple-darwin.tar.gz"
+checksum = "sha256:b18e2716adeae3a2ce0422fef00b5acc304ef1d963f0239548c83bce55e25147"
+url = "https://github.com/jdx/usage/releases/download/v7.7.0/usage-universal-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
