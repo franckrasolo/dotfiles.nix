@@ -21,6 +21,7 @@ tools = "mise ls --global --outdated"
 [tools]
 bun = "latest"
 jscpd = "latest"
+"github:anomalyco/darkline" = "latest"
 "github:remotemobprogramming/mob" = "latest"
 "github:vladkens/macmon" = "latest"
 "github:qu8n/mddog" = "latest"

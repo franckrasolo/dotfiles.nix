@@ -66,6 +66,16 @@ url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-apple-
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
+[[tools."github:anomalyco/darkline"]]
+version = "1.5.0"
+backend = "github:anomalyco/darkline"
+specifiers = ["latest"]
+
+[tools."github:anomalyco/darkline"."platforms.macos-arm64"]
+checksum = "sha256:cc6353adadcbabd0fc229a937e7cfe30f22c69f590147731941d584cb6f8b042"
+url = "https://github.com/anomalyco/darkline/releases/download/v1.5.0/darkline-1.5.0-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anomalyco/darkline/releases/assets/917391000"
+
 [[tools."github:edden27/dog"]]
 version = "0.1.1"
 backend = "github:edden27/dog"
