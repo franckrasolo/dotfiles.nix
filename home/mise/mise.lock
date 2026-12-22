@@ -3,14 +3,14 @@
 lockfile_version = 5
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.14.17"
+version = "1.15.0"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:8bbb00436f6be9e8899d2b1588c2855217f28e71592fbdb917a1fc9e9ae32125"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.14.17/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/915459672"
+checksum = "sha256:f4334a73cae9d9566c57054183138cda09b9e05d7b49958fbd72345fb2402e1d"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.15.0/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/921456263"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
@@ -25,14 +25,14 @@ url_api = "https://api.github.com/repos/gastownhall/beads/releases/assets/917932
 provenance = "github-attestations"
 
 [[tools."aqua:smol-machines/smolvm"]]
-version = "1.44.2"
+version = "1.45.0"
 backend = "aqua:smol-machines/smolvm"
 specifiers = ["latest"]
 
 [tools."aqua:smol-machines/smolvm"."platforms.macos-arm64"]
-checksum = "sha256:48bb7e8431fbb00cd37b33eb9d8326eb81c6e9fa63c872f7b2e99747ea56be15"
-url = "https://github.com/smol-machines/smolvm/releases/download/v1.44.2/smolvm-1.44.2-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/918083353"
+checksum = "sha256:7f0328dabfa551dea0193de2dc4a95fbd35019dfa776bb39cc274906d5c1efb8"
+url = "https://github.com/smol-machines/smolvm/releases/download/v1.45.0/smolvm-1.45.0-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/921002400"
 
 [[tools.aube]]
 version = "2.13.0"
@@ -67,14 +67,14 @@ signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.ym
 repository_ids = { repository = "1078762196" }
 
 [[tools."github:anomalyco/darkline"]]
-version = "1.5.0"
+version = "1.5.3"
 backend = "github:anomalyco/darkline"
 specifiers = ["latest"]
 
 [tools."github:anomalyco/darkline"."platforms.macos-arm64"]
-checksum = "sha256:cc6353adadcbabd0fc229a937e7cfe30f22c69f590147731941d584cb6f8b042"
-url = "https://github.com/anomalyco/darkline/releases/download/v1.5.0/darkline-1.5.0-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anomalyco/darkline/releases/assets/917391000"
+checksum = "sha256:234a23f52aa0d6097584b627ce6fe01b17bf6602682d5824cee841badd2b699a"
+url = "https://github.com/anomalyco/darkline/releases/download/v1.5.3/darkline-1.5.3-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anomalyco/darkline/releases/assets/922584953"
 
 [[tools."github:edden27/dog"]]
 version = "0.1.1"
@@ -87,14 +87,14 @@ url = "https://github.com/edden27/dog/releases/download/v0.1.1/dog-macos-arm64.t
 url_api = "https://api.github.com/repos/edden27/dog/releases/assets/604738270"
 
 [[tools."github:qu8n/mddog"]]
-version = "1.18.0"
+version = "2.0.0"
 backend = "github:qu8n/mddog"
 specifiers = ["latest"]
 
 [tools."github:qu8n/mddog"."platforms.macos-arm64"]
-checksum = "sha256:cf5ab41f02865b39f7bf5466de42642d780afc6ab038ca22277f01fb2f865e2d"
-url = "https://github.com/qu8n/mddog/releases/download/v1.18.0/mdd-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/qu8n/mddog/releases/assets/901878093"
+checksum = "sha256:a1e15ab714fceca33ca4b1093bec86332789bfb80e15943a7fb9c65aa3cf7851"
+url = "https://github.com/qu8n/mddog/releases/download/v2.0.0/mdd-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/qu8n/mddog/releases/assets/918176053"
 
 [[tools."github:remotemobprogramming/mob"]]
 version = "5.4.4"
@@ -180,17 +180,17 @@ url = "https://github.com/NixOS/nixpkgs/archive/dd3cfcafd3168dacca0c76edcb40f602
 nix_record = "nixpkgs-v1-sha256:6e7f0981005cee673a003474359c22ed136468dd86b853bd0be806e4aea25785"
 
 [[tools.oh-my-pi]]
-version = "19.8.8"
+version = "19.8.9"
 backend = "github:can1357/oh-my-pi"
 specifiers = ["latest"]
 
 [tools.oh-my-pi."platforms.macos-arm64"]
-checksum = "sha256:15df795bb7a5220d33936df5c3696826a134e110a580d38bce32703a4bc3d8ad"
-url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.8/omp-darwin-arm64"
-url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/918066309"
+checksum = "sha256:7b297508471e12078e72c4abd7acf020f106075f8f2d3b28504a3d95a6211678"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.9/omp-darwin-arm64"
+url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/919062626"
 
 [[tools.opencode]]
-version = "2.6.6"
+version = "2.6.7"
 backend = "github:anomalyco/opencode"
 specifiers = ["latest"]
 
@@ -201,20 +201,20 @@ version_prefix = "v"
 repository = "github.com/anomalyco/opencode"
 
 [tools.opencode."platforms.macos-arm64"]
-checksum = "sha256:bb743972e90a818371c432e7076646b7fb2872b94c8b3ebd31717de4c636253d"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-darwin-arm64.zip"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/909541954"
+checksum = "sha256:d9e33dc8611784f98bfdf290a43fa3cd08c6c3da81e241bea583fe09c728ce51"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-darwin-arm64.zip"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/920875256"
 provenance = "github-attestations"
 
 [[tools.pi]]
-version = "1.10.0"
+version = "1.11.0"
 backend = "aqua:earendil-works/pi"
 specifiers = ["latest"]
 
 [tools.pi."platforms.macos-arm64"]
-checksum = "sha256:f62b267c3f5a47b5cf2c560f883b599f530be1729e5a33b4df4769e9b32b1f8f"
-url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/867551054"
+checksum = "sha256:44628583b354ea6ed3652befc8fbedffdea637086cd845d2e10e8347f2436621"
+url = "https://github.com/earendil-works/pi/releases/download/v1.11.0/pi-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/918081515"
 
 [[tools.television]]
 version = "0.15.9"

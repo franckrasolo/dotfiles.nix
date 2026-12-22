@@ -24,15 +24,14 @@ url = "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-osx-
 url_api = "https://api.github.com/repos/duckdb/duckdb/releases/assets/771954432"
 
 [[tools."github:chrishrb/go-grip"]]
-version = "0.11.0"
+version = "0.12.0"
 backend = "github:chrishrb/go-grip"
 specifiers = ["latest"]
 
 [tools."github:chrishrb/go-grip"."platforms.macos-arm64"]
-checksum = "sha256:120d61d9487edc21bd460fa7fa9f4679b2387157e6f005a605cdde9613d5e188"
-checksum_source = "mise-versions"
-url = "https://github.com/chrishrb/go-grip/releases/download/v0.11.0/go-grip-v0.11.0-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/chrishrb/go-grip/releases/assets/688689821"
+checksum = "sha256:9925af4783ec9f00028bbe7548e9687d36592e119971b009f49a71d786fbf5b9"
+url = "https://github.com/chrishrb/go-grip/releases/download/v0.12.0/go-grip-v0.12.0-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/chrishrb/go-grip/releases/assets/920674077"
 
 [[tools.go]]
 version = "1.27.5"
@@ -75,8 +74,8 @@ checksum = "sha256:61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6
 url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz"
 
 [[tools."npm:skills"]]
-version = "1.12.1"
-aube = { path = "locks/mise.local/npm-skills/1.12.1", digest = "sha256:a2fea9984111e0ef1584e8d18250838b44fc177d44cf1fd11e0526ff2107253d" }
+version = "1.12.2"
+aube = { path = "locks/mise.local/npm-skills/1.12.2", digest = "sha256:2352434f422efaa43df1bff1bacfa51b1136d7c52b8c4e750d7caaa4f0492374" }
 backend = "npm:skills"
 specifiers = ["latest"]
 

@@ -9,16 +9,16 @@ importers:
   .:
     dependencies:
       skills:
-        specifier: 1.12.1
-        version: 1.12.1
+        specifier: 1.12.2
+        version: 1.12.2
 
 packages:
 
   nostics@1.4.0:
     resolution: {integrity: sha512-WjXHOuNuzY3MPKOoCT2zL1Sa3cS2mOUe4o8F94JvBOH2cGfyNItbQmCb2pNHIxoodd5O+vtmmHq7PoSZVGgCHA==}
 
-  skills@1.12.1:
-    resolution: {integrity: sha512-m0OKHHFiRXwI5D3TpzeBT8Fvt8fVumEcyLIS05gvN5IVDQ3f2zfbfPxPeBQDRC+7jHNnPks9+1N5P5HHWG+a9Q==}
+  skills@1.12.2:
+    resolution: {integrity: sha512-pXKuBx29GnNqtZcXRmb8tyHhk+IrV62UCLWG0ADeKcsEmlybkWjyy5LG9Lk+JOHBj8g8DmJDj/pKhh/tNoRbeQ==}
     engines: {node: '>=22.20.0'}
     hasBin: true
 
@@ -35,7 +35,7 @@ snapshots:
 
   nostics@1.4.0: {}
 
-  skills@1.12.1:
+  skills@1.12.2:
     dependencies:
       nostics: 1.4.0
       tar: 8.1.12
