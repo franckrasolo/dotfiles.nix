@@ -3,14 +3,14 @@
 lockfile_version = 5
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.15.0"
+version = "1.15.1"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:f4334a73cae9d9566c57054183138cda09b9e05d7b49958fbd72345fb2402e1d"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.15.0/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/921456263"
+checksum = "sha256:6c64c9a84dd50aa057c02a98edb114140933d3037a86866b1981057d5ba23390"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.15.1/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/927719094"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
@@ -67,14 +67,14 @@ signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.ym
 repository_ids = { repository = "1078762196" }
 
 [[tools."github:anomalyco/darkline"]]
-version = "1.5.3"
+version = "1.5.9"
 backend = "github:anomalyco/darkline"
 specifiers = ["latest"]
 
 [tools."github:anomalyco/darkline"."platforms.macos-arm64"]
-checksum = "sha256:234a23f52aa0d6097584b627ce6fe01b17bf6602682d5824cee841badd2b699a"
-url = "https://github.com/anomalyco/darkline/releases/download/v1.5.3/darkline-1.5.3-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anomalyco/darkline/releases/assets/922584953"
+checksum = "sha256:1289b3ffcc253121e1c89b79ca66d399b6b5bdee650fd3900238cc687c96b1a6"
+url = "https://github.com/anomalyco/darkline/releases/download/v1.5.9/darkline-1.5.9-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anomalyco/darkline/releases/assets/928403817"
 
 [[tools."github:edden27/dog"]]
 version = "0.1.1"
@@ -87,14 +87,14 @@ url = "https://github.com/edden27/dog/releases/download/v0.1.1/dog-macos-arm64.t
 url_api = "https://api.github.com/repos/edden27/dog/releases/assets/604738270"
 
 [[tools."github:qu8n/mddog"]]
-version = "2.0.0"
+version = "2.0.2"
 backend = "github:qu8n/mddog"
 specifiers = ["latest"]
 
 [tools."github:qu8n/mddog"."platforms.macos-arm64"]
-checksum = "sha256:a1e15ab714fceca33ca4b1093bec86332789bfb80e15943a7fb9c65aa3cf7851"
-url = "https://github.com/qu8n/mddog/releases/download/v2.0.0/mdd-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/qu8n/mddog/releases/assets/918176053"
+checksum = "sha256:31b598ea28a21217b713155ae036847e2e6fa21239863af1aeb0609d2f13fc64"
+url = "https://github.com/qu8n/mddog/releases/download/v2.0.2/mdd-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/qu8n/mddog/releases/assets/928829551"
 
 [[tools."github:remotemobprogramming/mob"]]
 version = "5.4.4"
@@ -180,14 +180,14 @@ url = "https://github.com/NixOS/nixpkgs/archive/dd3cfcafd3168dacca0c76edcb40f602
 nix_record = "nixpkgs-v1-sha256:6e7f0981005cee673a003474359c22ed136468dd86b853bd0be806e4aea25785"
 
 [[tools.oh-my-pi]]
-version = "19.8.9"
+version = "19.8.11"
 backend = "github:can1357/oh-my-pi"
 specifiers = ["latest"]
 
 [tools.oh-my-pi."platforms.macos-arm64"]
-checksum = "sha256:7b297508471e12078e72c4abd7acf020f106075f8f2d3b28504a3d95a6211678"
-url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.9/omp-darwin-arm64"
-url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/919062626"
+checksum = "sha256:f45be173800c2532ede4e2a087c231743b40756c1541b226c3621aac34f8a649"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.11/omp-darwin-arm64"
+url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/925141700"
 
 [[tools.opencode]]
 version = "2.6.7"
