@@ -1,4 +1,4 @@
-min_version = { hard = "2026.12.15" }
+min_version = { hard = "2026.12.21" }
 
 [settings]
 env_shell_expand = true
