@@ -3,13 +3,13 @@
 lockfile_version = 5
 
 [[tools.arbitre]]
-version = "3.1.0"
+version = "3.2.0"
 backend = "packslip:github.com/jdx/arbitre"
 specifiers = ["latest"]
 
 [tools.arbitre."platforms.macos-arm64"]
-checksum = "sha256:930459d98e3006c5d1db3758971975f080d2e49600415a48c856d95f023f52e4"
-url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_darwin_arm64.tar.gz"
+checksum = "sha256:0350a73ab4ee32768699dcdf3d0d89c098061762304cc693d5ae707a78a295d8"
+url = "https://github.com/jdx/arbitre/releases/download/v3.2.0/arbitre_3.2.0_darwin_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
 repository_ids = { repository = "1404951382" }
 
