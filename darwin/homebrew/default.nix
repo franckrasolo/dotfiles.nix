@@ -17,7 +17,6 @@ let
     "crest-browser"
     (systemApp (cask "duckduckgo"))
     "opera"
-    "zen"
   ];
 in
 {
