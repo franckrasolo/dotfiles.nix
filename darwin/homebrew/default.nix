@@ -14,7 +14,6 @@ let
   };
 
   webBrowsers = [
-    "arc"
     "crest-browser"
     (systemApp (cask "duckduckgo"))
     "opera"
