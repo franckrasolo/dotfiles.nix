@@ -74,8 +74,8 @@ checksum = "sha256:61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6
 url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz"
 
 [[tools."npm:skills"]]
-version = "1.12.2"
-aube = { path = "locks/mise.local/npm-skills/1.12.2", digest = "sha256:2352434f422efaa43df1bff1bacfa51b1136d7c52b8c4e750d7caaa4f0492374" }
+version = "1.13.1"
+aube = { path = "locks/mise.local/npm-skills/1.13.1", digest = "sha256:177d28f397b0a2cc819bbdde70f92e200dd070e843a5c39e28455aa22d2e41a7" }
 backend = "npm:skills"
 specifiers = ["latest"]
 

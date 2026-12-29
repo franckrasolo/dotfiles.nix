@@ -3,14 +3,14 @@
 lockfile_version = 5
 
 [[tools."aqua:alibaba/open-code-review"]]
-version = "1.15.4"
+version = "1.15.5"
 backend = "aqua:alibaba/open-code-review"
 specifiers = ["latest"]
 
 [tools."aqua:alibaba/open-code-review"."platforms.macos-arm64"]
-checksum = "sha256:6bc6d6a349020da2f51079cd06ec6f8f5a04bf8ef42223b121367f2f2f18f2ac"
-url = "https://github.com/alibaba/open-code-review/releases/download/v1.15.4/opencodereview-darwin-arm64"
-url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/956512342"
+checksum = "sha256:41b87d58a0fa21876e7251507b3fbd54c069f56e4a54a7e61b86bcb4541fb419"
+url = "https://github.com/alibaba/open-code-review/releases/download/v1.15.5/opencodereview-darwin-arm64"
+url_api = "https://api.github.com/repos/alibaba/open-code-review/releases/assets/962328018"
 provenance = "github-attestations"
 
 [[tools."aqua:gastownhall/beads"]]
@@ -25,14 +25,14 @@ url_api = "https://api.github.com/repos/gastownhall/beads/releases/assets/917932
 provenance = "github-attestations"
 
 [[tools."aqua:smol-machines/smolvm"]]
-version = "1.46.0"
+version = "1.46.2"
 backend = "aqua:smol-machines/smolvm"
 specifiers = ["latest"]
 
 [tools."aqua:smol-machines/smolvm"."platforms.macos-arm64"]
-checksum = "sha256:00ff0283c96db98f60d6e1c00a43716d4678b8efd1d02e1a0276d24945e709a0"
-url = "https://github.com/smol-machines/smolvm/releases/download/v1.46.0/smolvm-1.46.0-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/957584497"
+checksum = "sha256:1b2edef667c09d02f6f7e58b2e22f8ea21f80c8122d12c2c788ad8eed141e3d8"
+url = "https://github.com/smol-machines/smolvm/releases/download/v1.46.2/smolvm-1.46.2-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/smol-machines/smolvm/releases/assets/962392215"
 
 [[tools.aube]]
 version = "2.14.0"
@@ -56,25 +56,25 @@ url = "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-aa
 url_api = "https://api.github.com/repos/oven-sh/bun/releases/assets/900958532"
 
 [[tools.fnox]]
-version = "1.55.0"
+version = "1.57.0"
 backend = "packslip:github.com/jdx/fnox"
 specifiers = ["latest"]
 
 [tools.fnox."platforms.macos-arm64"]
-checksum = "sha256:4e2f81e4db5cafb2d1eaca95fea891e94e90bc0991a5383230f3e698a2b6a6b4"
-url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-aarch64-apple-darwin.tar.gz"
+checksum = "sha256:2f8117dcb6ffb35ccdab11cf5f2d0eee5b541b3235a52c68ffc9dcd1628eca65"
+url = "https://github.com/jdx/fnox/releases/download/v1.57.0/fnox-aarch64-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
 [[tools."github:anomalyco/darkline"]]
-version = "1.8.2"
+version = "1.9.2"
 backend = "github:anomalyco/darkline"
 specifiers = ["latest"]
 
 [tools."github:anomalyco/darkline"."platforms.macos-arm64"]
-checksum = "sha256:1f510041cc837c549d89680ad10a64da5eb788ae5958d94717f1760aee57ad06"
-url = "https://github.com/anomalyco/darkline/releases/download/v1.8.2/darkline-1.8.2-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anomalyco/darkline/releases/assets/960801509"
+checksum = "sha256:8c18cfc82e814a0aaf538b99c468b19b9dc9a7a850df482bf15774c0ac16107c"
+url = "https://github.com/anomalyco/darkline/releases/download/v1.9.2/darkline-1.9.2-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anomalyco/darkline/releases/assets/964276849"
 
 [[tools."github:edden27/dog"]]
 version = "0.1.1"
@@ -139,14 +139,14 @@ url_api = "https://api.github.com/repos/zeroclaw-labs/zeroclaw/releases/assets/8
 provenance = "github-attestations"
 
 [[tools."github:zjrosen/perles"]]
-version = "0.9.3"
+version = "0.9.4"
 backend = "github:zjrosen/perles"
 specifiers = ["latest"]
 
 [tools."github:zjrosen/perles"."platforms.macos-arm64"]
-checksum = "sha256:9797069c7a39efe3e0ca5299373e540d95aa62b087f88255d4dd3d729bfb5bc0"
-url = "https://github.com/zjrosen/perles/releases/download/v0.9.3/perles_0.9.3_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/zjrosen/perles/releases/assets/936760062"
+checksum = "sha256:c99132e7e9ce140b1787e04c452098dbe5f49076aafc6250bf256587558e8aa2"
+url = "https://github.com/zjrosen/perles/releases/download/v0.9.4/perles_0.9.4_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/zjrosen/perles/releases/assets/963344322"
 
 [[tools.herdr]]
 version = "0.9.5"
@@ -180,17 +180,17 @@ url = "https://github.com/NixOS/nixpkgs/archive/dd3cfcafd3168dacca0c76edcb40f602
 nix_record = "nixpkgs-v1-sha256:6e7f0981005cee673a003474359c22ed136468dd86b853bd0be806e4aea25785"
 
 [[tools.oh-my-pi]]
-version = "19.8.15"
+version = "19.8.16"
 backend = "github:can1357/oh-my-pi"
 specifiers = ["latest"]
 
 [tools.oh-my-pi."platforms.macos-arm64"]
-checksum = "sha256:248c61b5bb3945ded2bfaff37756dbcbd454532b5ccd2150d0c9248c5fe1a19f"
-url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-darwin-arm64"
-url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/953179571"
+checksum = "sha256:468934bbc7aa877ecf4b0a080782631325fd17e8eb0cf8f3080046b23f981b2d"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.16/omp-darwin-arm64"
+url_api = "https://api.github.com/repos/can1357/oh-my-pi/releases/assets/962532263"
 
 [[tools.opencode]]
-version = "2.6.7"
+version = "2.7.0"
 backend = "github:anomalyco/opencode"
 specifiers = ["latest"]
 
@@ -201,9 +201,9 @@ version_prefix = "v"
 repository = "github.com/anomalyco/opencode"
 
 [tools.opencode."platforms.macos-arm64"]
-checksum = "sha256:d9e33dc8611784f98bfdf290a43fa3cd08c6c3da81e241bea583fe09c728ce51"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-darwin-arm64.zip"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/920875256"
+checksum = "sha256:241b846a3008c6b5ca091f50d9cedcfcebd21b298d51e9b83c451bb2821a055c"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-darwin-arm64.zip"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/963934176"
 provenance = "github-attestations"
 
 [[tools.pi]]
